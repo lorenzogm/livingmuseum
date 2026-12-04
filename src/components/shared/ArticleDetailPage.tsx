@@ -41,6 +41,7 @@ export function ArticleDetailPage({ article }: ArticleDetailPageProps) {
             <Image
               src={article.featuredImage}
               alt={article.title}
+              aspectRatio="16:9"
               className="w-full h-full object-cover"
               fill
             />
@@ -98,6 +99,7 @@ export function ArticleDetailPage({ article }: ArticleDetailPageProps) {
                       <Image
                         src={item.image}
                         alt={item.alt}
+                        aspectRatio={item.fit === 'contain' ? '16:9' : '4:3'}
                         className={`w-full h-full ${item.fit === 'contain' ? 'object-contain' : 'object-cover'}`}
                         fill
                       />
