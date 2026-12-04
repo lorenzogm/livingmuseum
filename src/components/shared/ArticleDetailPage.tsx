@@ -94,11 +94,11 @@ export function ArticleDetailPage({ article }: ArticleDetailPageProps) {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {article.gallery.map((item, index) => (
                   <div key={index} className="space-y-2">
-                    <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
+                    <div className={`relative ${item.fit === 'contain' ? 'aspect-video' : 'aspect-[4/3]'} overflow-hidden rounded-lg`}>
                       <Image
                         src={item.image}
                         alt={item.alt}
-                        className="w-full h-full object-cover"
+                        className={`w-full h-full ${item.fit === 'contain' ? 'object-contain' : 'object-cover'}`}
                         fill
                       />
                     </div>
