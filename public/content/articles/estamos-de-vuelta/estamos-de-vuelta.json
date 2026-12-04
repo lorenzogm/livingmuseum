@@ -1,0 +1,33 @@
+{
+  "id": "estamos-de-vuelta",
+  "title": "¡Estamos de vuelta!",
+  "slug": "estamos-de-vuelta",
+  "featuredImage": "/content/articles/estamos-de-vuelta/images/estamos-de-vuelta-featured.jpg",
+  "excerpt": "Living Museum comienza sus residencias artísticas para este curso 2026-2027. Este año también contamos con el espacio de Condeduque, en Madrid, un lugar donde siempre se abre la puerta a la cultura, la creación y el encuentro artístico. Es una suerte poder reunirnos y trabajar en común desde el acompañamiento, la cercanía y la amabilidad que hacen que este proyecto sea tan especial.",
+  "date": "2026-12-04",
+  "dateFormatted": "diciembre, 2026",
+  "category": "residencias artísticas",
+  "tags": ["residencias artísticas", "arte", "creación", "condeduque", "living museum madrid"],
+  "url": "/actualidad/estamos-de-vuelta",
+  "content": [
+    "Living Museum comienza sus residencias artísticas para este curso 2026-2027. Este año también contamos con el espacio de Condeduque, en Madrid, un lugar donde siempre se abre la puerta a la cultura, la creación y el encuentro artístico. Es una suerte poder reunirnos y trabajar en común desde el acompañamiento, la cercanía y la amabilidad que hacen que este proyecto sea tan especial.",
+    "Desde el año pasado, hemos crecido como personas, como grupo y como propuesta. La experiencia de las residencias anteriores nos ha permitido aprender, construir vínculos y reconocer el valor de todo lo que sucede cuando compartimos un espacio de creación. Todo ese recorrido se convierte ahora en un sostén para esta nueva etapa: una experiencia colectiva que nos permite acoger, acompañar y dar la bienvenida a quienes se incorporan por primera vez, compartiendo los aprendizajes, los cuidados y la confianza que hemos ido construyendo a lo largo del camino.",
+    "Si bien estamos deseando que surjan novedades, explorar nuevas ideas y disfrutar de muchas horas de taller que terminen en momentos «eureka», también queremos seguir cuidando los vínculos y las relaciones entre quienes formamos parte de Living Museum. Porque creemos que la posibilidad de crear en un entorno de confianza, respeto y apoyo mutuo es una parte fundamental de lo que hace que participar en este proyecto sea tan significativo en nuestro día a día.",
+    "Los primeros días han servido para aterrizar después del verano, conocernos o reencontrarnos, compartir expectativas y comenzar a imaginar nuevos caminos. Poco a poco, hemos empezado a dar forma a los primeros trabajos de esta nueva residencia artística.",
+    "Comenzamos este recorrido con ilusión, agradecimiento por lo vivido y ganas de todo lo que está por venir. ¡No podemos esperar a compartir este camino!"
+  ],
+  "gallery": [
+    {
+      "image": "/content/articles/estamos-de-vuelta/images/estamos-de-vuelta-gallery-1.jpg",
+      "caption": "Primeros momentos compartidos en la residencia artística",
+      "alt": "Participantes de Living Museum reunidos en el espacio de creación",
+      "fit": "contain"
+    },
+    {
+      "image": "/content/articles/estamos-de-vuelta/images/estamos-de-vuelta-gallery-2.jpg",
+      "caption": "Un encuentro de creación y acompañamiento",
+      "alt": "Participantes compartiendo una actividad artística en Condeduque",
+      "fit": "contain"
+    }
+  ]
+}
