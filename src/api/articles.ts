@@ -1,6 +1,7 @@
 // Articles content and types
 
 // Import individual article data (chronologically sorted - newest first)
+import feliz2027Data from '../../public/content/articles/feliz-2027/feliz-2027.json';
 import estamosDeVueltaData from '../../public/content/articles/estamos-de-vuelta/estamos-de-vuelta.json';
 import convocatoriaResidenciasArtisticas2627Data from '../../public/content/articles/convocatoria-residencias-artisticas-living-museum-26-27/convocatoria-residencias-artisticas-living-museum-26-27.json';
 import caleidoscopicaExposicionFinalData from '../../public/content/articles/caleidoscopica-exposicion-final-terceras-residencias-artisticas/caleidoscopica-exposicion-final-terceras-residencias-artisticas.json';
@@ -46,6 +47,7 @@ export interface ArticlesPageContent {
 
 // Combine all articles (chronologically sorted - newest first)
 const allArticles: Article[] = [
+  feliz2027Data as Article,
   estamosDeVueltaData as Article,
   convocatoriaResidenciasArtisticas2627Data as Article,
   caleidoscopicaExposicionFinalData as Article,
@@ -89,6 +91,7 @@ export const getFeaturedArticles = (limit: number = 4): Article[] => {
 
 // Export data for use in other modules
 export {
+  feliz2027Data,
   estamosDeVueltaData,
   convocatoriaResidenciasArtisticas2627Data,
   caleidoscopicaExposicionFinalData,
