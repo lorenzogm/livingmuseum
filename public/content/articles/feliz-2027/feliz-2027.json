@@ -1,0 +1,27 @@
+{
+  "id": "feliz-2027",
+  "title": "Feliz 2027",
+  "slug": "feliz-2027",
+  "featuredImage": "/content/articles/feliz-2027/images/feliz-2027.png",
+  "excerpt": "Se acerca 2027 y estas fechas tienen todos los ingredientes para dar las gracias. Sea cual sea tu relación con Living Museum, queremos que sepas que podemos llevar a cabo este proyecto porque lo hacemos en conjunto.",
+  "date": "2026-12-31",
+  "dateFormatted": "diciembre, 2026",
+  "category": "noticias",
+  "tags": ["living museum madrid", "arte", "creación"],
+  "url": "/actualidad/feliz-2027",
+  "content": [
+    "Se acerca 2027 y estas fechas tienen todos los ingredientes para dar las gracias. Sea cual sea tu relación con Living Museum, queremos que sepas que podemos llevar a cabo este proyecto porque lo hacemos en conjunto.",
+    "No queríamos dejar pasar la oportunidad de recordar que aquello que nos importa, es mejor hacerlo en equipo y sostenernos. Los últimos días antes de sumergirnos en las vacaciones, el turrón y la celebración prácticamente constante de fin de año, hemos trabajado en el taller con nuestro ritmo habitual. Estamos deseando que veáis nuestros avances y actividades.",
+    "A veces es complicado dar una pausa cuando tienes un plan creativo y un método en marcha, pero aunque no estemos físicamente, tenemos que admitir que tenemos la opción de escribirnos por mensajes todas las ideas que nos burbujean y recuerdan a los demás.",
+    "A todas las personas , que quizá no podemos escribiros por el teléfono, no podíamos resistirnos a dejar este mensaje aquí:",
+    "Esperamos que tengáis unas fechas dulces y festivas, junto a las personas que queréis."
+  ],
+  "gallery": [
+    {
+      "image": "/content/articles/feliz-2027/images/feliz-2027.png",
+      "caption": "Felicitación de fin de año de Living Museum",
+      "alt": "Felicitación de fin de año de Living Museum",
+      "fit": "contain"
+    }
+  ]
+}
