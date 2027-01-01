@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
-import { Roboto, DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/shared/Header";
 import Footer from "@/components/shared/Footer";
 import CookieConsent from "@/components/shared/CookieConsent";
 
-const roboto = Roboto({ 
-  subsets: ["latin"],
-  weight: ['100', '300', '400', '500', '700', '900'],
+const roboto = localFont({
+  src: './fonts/roboto.ttf',
+  weight: '100 900',
   display: 'swap',
   variable: '--font-roboto',
 });
 
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+const dmSans = localFont({
+  src: './fonts/dm-sans.ttf',
+  weight: '100 900',
   display: 'swap',
   variable: '--font-dm-sans',
 });
